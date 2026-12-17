@@ -1,22 +1,24 @@
 # Hi, I'm Ryan Reyes
 
-Computer Engineering graduate from **Texas State University** (Dec 2026), focused on **embedded systems, hardware and robotics**. I like working where software meets hardware: register-level firmware, sensors, and getting real devices to behave.
+**B.S. Computer Engineering, Texas State University (December 2026)**
 
-Currently looking for **embedded / firmware, hardware validation and robotics** roles.
+I work on embedded systems, FPGA/RTL design and computer vision: bare-metal C on Zynq, sensor integration over I2C, SPI and UART, and vision for an autonomous robot.
+
+Open to **embedded systems, FPGA/RTL and hardware engineering** roles.
 
 ## Projects
 
-- **[Autonomous Robot Perception](https://github.com/Reyezz22/autonomous-robot-perception)**: stop sign, traffic light and obstacle detection for a senior design robot (Python, OpenCV, Raspberry Pi, VL53L0X time-of-flight sensor)
-- **PID Controller Design**: designed and tuned a PID controller for a three-pole plant with root locus and Ziegler-Nichols, then built it as an op-amp circuit in LTSpice. Cut settling time by 79% (484 → 100 ms) with under 3% overshoot (MATLAB, LTSpice)  
+- **[Autonomous Mobile Robot (Senior Design)](https://github.com/Reyezz22/autonomous-robot-perception)**: traffic light and stop sign detection using HSV segmentation, contour analysis and geometric/brightness filtering, plus time-of-flight obstacle sensing, on a Raspberry Pi with a multidisciplinary team (Python, OpenCV)
+- **PID Control System Design & Optimization**: root-locus PID design, Ziegler–Nichols and hand tuning, cutting settling time by 79% (484 → 100 ms) with 2.93% overshoot, validated in MATLAB and LTspice  
   📄 [Portfolio (PDF)](pid-controller-portfolio.pdf) · 📝 [Full report](https://docs.google.com/document/d/1XI2USiEwHMOLoI-31KhjXNTPmJL8ZV3xfKEa7wd5p1c/view)
-- **Zynq Bare-Metal Labs**: register-level C on a Zynq-7000 (UART, I2C, SPI, XADC, timer PWM). Private for coursework reasons; available on request.
+- **Embedded Systems & Hardware Integration (Zynq labs)**: bare-metal C through memory-mapped registers; I2C/SPI temperature and gyroscope sensors over UART; ADC-based servo control with timer PWM and filtering. Code is private for coursework reasons; available on request.
 
-## Tools and skills
+## Technical skills
 
-- **Languages:** C, Python, MATLAB
-- **Embedded:** Zynq-7000, Vitis, Raspberry Pi, UART / I2C / SPI, ADC, PWM
-- **Vision:** OpenCV, NumPy
-- **Controls & circuits:** PID design, root locus, Bode analysis, LTSpice, op-amp circuits
+- **Programming & HDL:** Python, C, C++, SystemVerilog (RTL design)
+- **Embedded systems & hardware:** Raspberry Pi, Arduino, GPIO, PWM, I2C, SPI, UART, ADC, sensor integration
+- **Engineering tools:** Vivado, Vitis, Altium Designer, LTspice, Multisim, Microwind, MATLAB, OpenCV
+- **Development:** Linux (Ubuntu, Raspberry Pi OS), Visual Studio Code
 
 ## Contact
 
