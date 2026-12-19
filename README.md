@@ -1,6 +1,6 @@
 # Hi, I'm Ryan Reyes
 
-**B.S. Computer Engineering, Texas State University (December 2026)**
+**B.S. Electrical/Computer Engineering, Texas State University (December 2026)**
 
 I work on embedded systems, FPGA/RTL design and computer vision: bare-metal C on Zynq, sensor integration over I2C, SPI and UART, and vision for an autonomous robot.
 
