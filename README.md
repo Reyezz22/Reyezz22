@@ -8,7 +8,8 @@ Open to **embedded systems, FPGA/RTL and hardware engineering** roles.
 
 ## Projects
 
-- **[Autonomous Mobile Robot (Senior Design)](https://github.com/Reyezz22/autonomous-robot-perception)**: traffic light and stop sign detection using HSV segmentation, contour analysis and geometric/brightness filtering, plus time-of-flight obstacle sensing, on a Raspberry Pi with a multidisciplinary team (Python, OpenCV)
+- **[Autonomous Mobile Robot (Senior Design)](https://github.com/Reyezz22/autonomous-robot-perception)**: traffic light and stop sign detection using HSV segmentation, contour analysis and geometric/brightness filtering, plus time-of-flight obstacle sensing, on a Raspberry Pi with a multidisciplinary team (Python, OpenCV)  
+  📄 [Portfolio (PDF)](autonomous-robot-portfolio.pdf)
 - **PID Control System Design & Optimization**: root-locus PID design, Ziegler–Nichols and hand tuning, cutting settling time by 79% (484 → 100 ms) with 2.93% overshoot, validated in MATLAB and LTspice  
   📄 [Portfolio (PDF)](pid-controller-portfolio.pdf) · 📝 [Full report](https://docs.google.com/document/d/1XI2USiEwHMOLoI-31KhjXNTPmJL8ZV3xfKEa7wd5p1c/view)
 - **Embedded Systems & Hardware Integration (Zynq labs)**: bare-metal C through memory-mapped registers; I2C/SPI temperature and gyroscope sensors over UART; ADC-based servo control with timer PWM and filtering. Code is private for coursework reasons; available on request.
